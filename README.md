@@ -4,7 +4,8 @@
     <strong>AI/ML Researcher & Engineer</strong> · B.E. Software Engineering @ <strong>NUST ('27)</strong>
   </p>
   <p>
-    <strong>MITACS Globalink Research Intern</strong> @ University of Calgary - Schulich School of Engineering
+    <strong>Mitacs Globalink Research Intern (2026)</strong> @ University of Calgary
+    <!-- <strong>MITACS Globalink Research Intern</strong> @ University of Calgary - Schulich School of Engineering -->
   </p>
   <!-- <p>
     Seeking a thesis-based MSc for <strong>Fall 2027</strong>.
@@ -47,18 +48,20 @@ CNNs, RNNs and PEFT modules implemented and validated from scratch.
 
 ---
 
-### Currently
->
-**MITACS Globalink Research Intern, University of Calgary - Schulich School of Engineering**
->
-> Four parallel VLM adaptation pipelines over Qwen3-VL at **2B, 4B and 8B** - captioning,
-> object grounding, safety-violation reasoning, and all three jointly - two-phase LoRA SFT
-> -> GRPO against verifiable, code-computed rewards on an H100 SLURM cluster. A
-> single-variable design: does multi-task output help or hurt each sub-task, and does the
-> answer change with model size?
->
-> Running alongside it, an accuracy-latency-cost comparison across the three scales and a
-> multi-agent tier - finding where the capability gain stops paying for the inference.
+### Recent Research
+
+**Mitacs Globalink Research Intern, University of Calgary** *(Jul – Oct 2026)*
+
+> Studied whether supervised fine-tuning followed by GRPO improves vision-language models for
+> construction-safety inspection: Qwen3-VL at **2B, 4B and 8B**, LoRA SFT -> GRPO on UCalgary's
+> ARC cluster (SLURM). I built the training and evaluation pipeline and designed the verifiable
+> reward, testing it against degenerate strategies before training. GRPO raised recall by
+> **17–22 points** and F1 at every model size; per-rule analysis showed the gain was
+> concentrated in the most common safety rule.
+
+**Manuscript:** K. Ghorab, **N. Shan**, P. Zangeneh. *Effects of Supervised Fine-Tuning and
+Reinforcement Learning on Vision-Language Models for Construction Safety Inspection.*
+Submitted to ASCE Journal of Construction Engineering and Management, Dec 2026.
 
 ---
 
@@ -87,7 +90,7 @@ CNNs, RNNs and PEFT modules implemented and validated from scratch.
 
 ### Experience
 
-* **Research Intern** - MITACS Globalink, University of Calgary *(Jul 2026 – Present)*
+* **Research Intern** - Mitacs Globalink, University of Calgary *(Jul 2026 – Oct 2026)*
 * **AI Engineer (Contract)** - DeepDocs AI, France *(Nov 2025 – Jan 2026)*
 * **Quantum-AI Research Intern** - CETQAP *(Jun 2025 – Aug 2025)*
 * **AI/ML Intern** - Software Productivity Strategists *(Apr 2025 – May 2025)*
