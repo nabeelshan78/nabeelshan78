@@ -50,7 +50,7 @@ CNNs, RNNs and PEFT modules implemented and validated from scratch.
 
 ### Recent Research
 
-**Mitacs Globalink Research Intern, University of Calgary** *(Jul – Oct 2026)*
+**Mitacs Globalink Research Intern, University of Calgary** *(Aug – Oct 2026)*
 
 > Studied whether supervised fine-tuning followed by GRPO improves vision-language models for
 > construction-safety inspection: Qwen3-VL at **2B, 4B and 8B**, LoRA SFT -> GRPO on UCalgary's
